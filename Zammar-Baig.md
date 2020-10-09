@@ -1,4 +1,4 @@
-#Wiki Home Page: Zammar Baig ID:22011339
+# Wiki Home Page: Zammar Baig ID:22011339
 ## BSc Business Management and IT
 A paragraph of your interests in computing and why you enrolled in your course 
 ## CO452 Lesson : Tue 10:30 Nick
