@@ -1,5 +1,5 @@
 # Wiki Home Page: Zammar Baig ID: 22011339
-## BSc Business Management and Information Systems 
+## BSc Hons Business Management and Information Systems 
 I enrolled onto this course as I would like to pursue a career in a Business/IT mixed field.
 ## CO452 Lesson : Tue 13:30 Derek (also on Fri 10:30)
 ## Course work Assessment Part A 
