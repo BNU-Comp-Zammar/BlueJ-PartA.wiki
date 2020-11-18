@@ -8,3 +8,5 @@ I enrolled onto this course as I would like to pursue a career in the future in 
 3. [App03: Student Grades](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/wiki/App03:-Student-Grades)
 4. [App04: Stock Management](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/wiki/App04:-Product-Stock)
 ## Course Work Assessment Part B  
+5. [App05: Product Stock App]()
+6. [App06: Zuul Game]()
