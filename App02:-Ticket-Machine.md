@@ -68,6 +68,7 @@ This concept is introduced in Chapter 6 of BlueJ
 
 ## Testing
 [Testing 1](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/blob/master/app02-ticketmachine/Testing2.txt)
-[Testing 1](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/blob/master/app02-ticketmachine/testing3.txt)
+
+[Testing 2](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/blob/master/app02-ticketmachine/testing3.txt)
 ## Evaluation
 *To be completed by the student*
