@@ -57,28 +57,28 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message |  | |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 01 | Add Product | id = 101,<br/> Name = "Apple iPhone 12" | Product added |  | |
+| 02 | Add Product | id = 102,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
+| 03 | Add Product | id = 103,<br/> Name = "Google Pixel 4A" | Product added |  | |
+| 04 | Add Product | id = 104,<br/> Name = "Apple Mac" | Product added |  | |
+| 05 | Add Product | id = 105,<br/> Name = "Microsoft Surface" | Product added |  | |
+| 06 | Add Product<br/>(duplicate ID) | id = 200,<br/> name = "New Product" | New Product added |  | worked|
+| 07 | Add Product<br/>(blank name) |name = "" | Error Message | You have entered a blank name |worked |
+| 08 | Remove Product | id = 101| Product removed | removed |worked|
+| 09 | Remove Product<br/>(invalid ID) | id = 205| Error Message | Product ID 205 NOT FOUND!!! |worked |
+| 10 | Print All Products | Print Chosen | 10 products listed |  |worked |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Error Message | Invalid Menu Choice |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  |Invalid Menu Choice |
+| 13 | Sell Product | id = 104,<br/> amount = 2 | quantity = 5 |  104 - Apple Mac stock level 5 <br/> 104 Apple Mac stock level 3 | Worked |   
+| 14 | Sell Product<br/>(> stock) | id = 104,<br/> amount = 10 | quantity = 0 | 104 - Apple Mac stock level 3 <br/> 104 - Apple Mac stock level 0 | worked|   
+| 15 | Sell Product<br/>(-ve quantity) | id = 105,<br/> quantity = -2 | did the reverse | added 2 products instead of selling 2 | failed |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | n/a |n/a |
+| 17 | Low Stock | amount = 2 | 1 Products Listed | 104 Apple Mac | Stock level 0 |worked |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 17.txt <br/> ALL TESTING IN ONE FILE](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/blob/master/app05-stock/testing.txt)   
+
 
 ## Evaluation (10  Marks)
 
