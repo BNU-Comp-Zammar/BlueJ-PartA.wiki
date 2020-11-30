@@ -82,8 +82,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 
-*The student must write a simple evaluation which includes 5 suggested improvements*
+There are a few changes that I would make to improve this App slightly to insure that things will work a little more efficiently. 
 
-
-
+Here are some things I would change:
+1. Be able to sell more than one product at once
+2. To be able to have a track history of all products sold, delivered and changed e.t.c
+3. To be able to Search for any product with either just the ID code or the name 
+4. Add some variants to each product e.g colour and size 
+5. Be able to add prices and make returns of products if needed
 
