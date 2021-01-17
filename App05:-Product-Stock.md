@@ -77,7 +77,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 17.txt <br/> ALL TESTING IN ONE FILE](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/blob/master/app05-stock/testing.txt)   
+[Tests 1 to 17.txt <br/> ALL TESTING IN ONE FILE]()   
 
 
 ## Evaluation (10  Marks)
