@@ -8,4 +8,4 @@
 3. [App03: Student Grades](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/wiki/App03:-Student-Grades)
 4. [App04: Stock Management](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/wiki/App04:-Product-Stock)
 ## Course Work Assessment Part B  
-5. [App05: Product Stock App]()
+5. [App05: Product Stock App](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/wiki/App05:-Product-Stock)
